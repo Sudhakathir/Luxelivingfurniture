@@ -1,0 +1,235 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+nav{
+    background-color: #3E2723;
+    padding: 15px 10px;
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    text-align: center;
+  
+}
+.nav {
+    display: flex;
+     list-style: none;
+     gap:15px;
+     margin-top: 20px;
+    margin-bottom: 10px;
+  
+}
+.nav a{
+     color: #E6C27A;
+      text-decoration: none;
+     list-style: none;
+     font-weight: bolder;
+     font-size: 22px;
+     font-style: italic;
+}
+img{
+    height:70px;
+    
+}
+.nav a:hover{
+    cursor: pointer;
+    color: white;
+    border:2px solid white;
+    border-radius: 15px;
+    background-color: #E6C27A;
+    padding: 5px;
+} 
+
+/* Nav end*/
+
+.banner{
+         background-image: url('images/jj.jpg');  
+         height: 105vh;  
+         width:100%;
+         background-repeat: no-repeat;
+         background-size: cover;
+         padding-top: 30px;
+         padding-left: 200px;
+         text-align: center;
+
+}
+
+.banner h1{
+    
+    color: #B4E33D;
+    padding: 5px;
+    font-style: italic;
+}
+
+.banner h2{
+    color: white;
+    font-style: italic;
+    padding-top: 5px;
+    
+}
+.banner h6{
+    color:white;
+    font-weight: bold;
+    padding: 0%;
+    font-size: 20px;
+}
+.banner p{
+    color:#E6C27A;
+}
+
+/* form start*/
+body{
+    
+}
+.container{
+    background-image: url(images/bimg1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 50px;
+}
+form{
+    background-color: white;
+    padding:20px;
+    width:350px;
+    border-radius: 10px;
+    margin: auto;
+ 
+}
+.user{
+    display: flex;
+    flex-direction: column;
+    font-style: italic;
+    font-weight: bolder;
+}
+label{
+    font-style: italic;
+    font-weight: bolder;
+
+}
+.user label{
+    font-style: italic;
+    font-weight: bolder;
+
+}
+input, option{
+    font-style: italic;
+}
+
+.user input, textarea, select{
+    margin: 10px;
+    margin-top: 10px;
+    border: 2px solid brown;
+    border-radius: 5px;
+    padding: 5px;
+
+
+}
+
+.res{
+    font-style: italic;
+
+}
+button{
+    background-color: #3E2723;
+    margin: 10px;
+    margin-top: 10px;
+    border: 2px solid  #3E2723;
+    border-radius: 5px;
+    padding: 5px;
+    width:100%;
+    color:white;
+    font-style: italic;
+}
+button:hover{
+    background-color: rgb(8, 62, 240);
+    cursor: pointer;
+}
+#fil{
+    margin: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    padding: 5px;
+}
+.user option{
+    background-color:#3E2723;
+    color:white;
+}
+h1,p{
+    text-align: center;
+    padding: 15px;
+    font-style: italic;
+    font-weight: bolder;
+}
+h1{
+    font-size: 40px;
+}
+p{
+    font-size: 20px;
+}
+
+/* form end*/
+
+
+
+/* Footer */
+
+.footer {
+    background-color: #302017;
+    color: #F5EBDD;
+    padding: 20px 30px 15px;
+    font-style: italic;
+}
+
+.footercontainer {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.footercard{
+     width: 220px;
+     text-align: center;
+}
+
+.footercard h3 {
+    color: #C6A15B;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.para {
+    font-size: 15px;
+    line-height: 0.8;
+    
+}
+
+.footercard a {
+    display: inline-block;
+    color: #F5EBDD;
+    text-decoration: none;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.footerbox a:hover {
+    color: #C6A15B;
+    
+}
+
+.footer hr {
+    border: none;
+    border-top: 1px solid #80694A;
+    margin-top: 30px;
+}
+.copyright img{
+    height:60px;
+    
+}
+.copyright {
+    text-align: center;
+    font-size: 18px;
+    padding-top: 10px;
+}
+
+

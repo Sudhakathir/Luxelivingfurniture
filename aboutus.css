@@ -1,0 +1,215 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+nav{
+    background-color: #3E2723;
+    padding: 15px 10px;
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    text-align: center;
+  
+}
+.nav {
+    display: flex;
+     list-style: none;
+     gap:15px;
+     margin-top: 20px;
+    margin-bottom: 10px;
+  
+}
+.nav a{
+     color: #E6C27A;
+      text-decoration: none;
+     list-style: none;
+     font-weight: bolder;
+     font-size: 22px;
+     font-style: italic;
+}
+img{
+    height:70px;
+    
+}
+.nav a:hover{
+    cursor: pointer;
+    color: white;
+    border:2px solid white;
+    border-radius: 15px;
+    background-color: #E6C27A;
+    padding: 5px;
+} 
+
+/* Nav end*/
+
+
+.textborder{
+    text-align: center;
+    padding-top: 100px;
+}
+.textborder h1{
+    color: white;
+    padding: 5px;
+    font-size: 50px;
+    font-weight: bolder;
+    font-style: italic;
+}
+.textborder h2{
+    padding: 10px;
+    font-size: 30px;
+    font-weight: bolder;
+    font-style: italic;
+}
+.textborder p{
+    padding: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+}
+.btn{
+
+    display: inline-block;
+    padding: 8px 16px;
+    text-decoration: none;
+    cursor:pointer;
+    border: 2px solid rgb(41, 6, 6);
+    background-color:  #7a1907;
+    color: white;
+    border-radius: 15px;
+    font-style: italic;
+    font-size: 20px;
+    font-weight: bolder;
+     font-style: italic;
+      font-family: Georgia;
+
+
+}
+
+.imgabout{
+    background-image: url('images/brownfurn.jpg');
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 120vh;
+}
+
+
+
+/* who we are */
+
+.whoweare{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 40px 8%;
+    background-color: #ed9953;
+}
+
+.whoimg{
+    width: 48%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.allimg{
+    width: 48%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.whocontent{
+    flex: 1;
+}
+
+.whocontent h1{
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #121212;
+    margin-bottom: 15px;
+    font-weight: bolder;
+}
+
+.whocontent li{
+    font-size: 17px;
+    line-height: 2.8;
+    color: #121212;
+    font-weight: bolder;
+    list-style: square;
+}
+
+.whocontent p{
+    font-size: 17px;
+    line-height: 2.8;
+    color: #4b1701;
+    font-weight: bolder;
+}
+
+
+/* our story */
+
+
+/* Footer */
+
+.footer {
+    background-color: #302017;
+    color: #F5EBDD;
+    padding: 20px 30px 15px;
+    font-style: italic;
+}
+
+.footercontainer {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.footercard{
+     width: 220px;
+     text-align: center;
+}
+
+.footercard h3 {
+    color: #C6A15B;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.footercard p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.footercard a {
+    display: inline-block;
+    color: #F5EBDD;
+    text-decoration: none;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.footerbox a:hover {
+    color: #C6A15B;
+    
+}
+
+.footer hr {
+    border: none;
+    border-top: 1px solid #80694A;
+    margin-top: 30px;
+}
+.copyright img{
+    height:60px;
+    
+}
+.copyright {
+    text-align: center;
+    font-size: 18px;
+    padding-top: 10px;
+}
+
+
+
+
+
